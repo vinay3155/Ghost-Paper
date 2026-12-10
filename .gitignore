@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+.env.*
+*.log
+scratch_*.txt
+.DS_Store
+Thumbs.db
